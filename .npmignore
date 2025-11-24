@@ -1,0 +1,51 @@
+# 开发文件
+.git/
+.gitignore
+.vscode/
+.idea/
+
+# 构建工具
+node_modules/
+build/
+*.log
+
+# 测试文件
+test/
+test_async.js
+test_promise.js
+
+# 开发文档
+docs/
+MIGRATION_GUIDE_*.md
+
+# 构建脚本
+scripts/
+config.js
+
+# 临时文件
+.DS_Store
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# 调试文件
+*.deb
+*.rpm
+*.zip
+*.tar.gz
+
+# 构建缓存
+.cache/
+.nyc_output/
+coverage/
+
+# 开发配置
+.env
+.env.local
+.env.*.local
+
+# 其他
+electron/
+electron-builder.json

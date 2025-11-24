@@ -1,0 +1,80 @@
+{
+  "name": "ocrlitencnn_sdk",
+  "version": "2.0.0",
+  "description": "基于NCNN的高性能OCR识别SDK，支持Node.js 12.x-22.x，提供Promise异步API",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "keywords": [
+    "ocr",
+    "ncnn",
+    "chinese",
+    "text-recognition",
+    "promise",
+    "async",
+    "nodejs",
+    "native-addon",
+    "cross-platform",
+    "typescript"
+  ],
+  "scripts": {
+    "test": "node ./test/node/index.js && node ./test/node/async.js",
+    "start": "electron ./test/electron/main.js",
+    "rebuild": "node-gyp rebuild",
+    "configure": "node-gyp configure",
+    "build": "node-gyp build",
+    "clean": "node-gyp clean",
+    "install": "node-gyp rebuild",
+    "prebuild": "npm run rebuild",
+    "prepack": "npm run test",
+    "prepublishOnly": "npm run test"
+  },
+  "author": {
+    "name": "zengjing",
+    "email": "zengjing@example.com"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/your-org/ocrlitencnn_sdk#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/ocrlitencnn_sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-org/ocrlitencnn_sdk/issues"
+  },
+  "engines": {
+    "node": ">=12.0.0"
+  },
+  "os": [
+    "win32",
+    "darwin",
+    "linux"
+  ],
+  "cpu": [
+    "x64",
+    "ia32",
+    "arm64"
+  ],
+  "gypfile": true,
+  "dependencies": {
+    "node-addon-api": "^7.1.1"
+  },
+  "devDependencies": {
+    "node-gyp": "^9.4.1",
+    "electron": "^22.3.13"
+  },
+  "files": [
+    "build/Release/",
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE",
+    "models/",
+    "libs/",
+    "src",
+    "binding.gyp"
+  ],
+  "directories": {
+    "lib": "build/Release",
+    "test": "test"
+  }
+}

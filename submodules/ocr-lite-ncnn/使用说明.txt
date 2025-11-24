@@ -1,0 +1,4 @@
+
+1、编译前需要先将对应平台的libs拷贝到 ncnn-static/opencv-static 下面并解压
+
+2、模型下载地址：https://github.com/DayBreak-u/chineseocr_lite/tree/onnx/models_ncnn

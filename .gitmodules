@@ -1,0 +1,6 @@
+[submodule "submodules/ocr-lite-ncnn"]
+	path = submodules/ocr-lite-ncnn
+	url = http://git.sf-express.com/scm/fs-base/fs-base-elec-ocr-lite-ncnn.git
+[submodule "submodules/opencv-builder"]
+	path = submodules/opencv-builder
+	url = http://git.sf-express.com/scm/fs-base/fs-base-elec-open-cv-builder.git
